@@ -14,20 +14,4 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Erlang-DD9AE6?style=for-the-badge&logo=erlang&logoColor=2A2040" alt="Erlang"> <img src="https://img.shields.io/badge/Java-8767BD?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Linux-2A2040?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"> <img src="https://img.shields.io/badge/Jenkins-8767BD?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins"> <img src="https://img.shields.io/badge/HTML-EDDA52?style=for-the-badge&logo=html5&logoColor=2A2040" alt="HTML"> <img src="https://img.shields.io/badge/CSS-A6CBEF?style=for-the-badge&logo=css&logoColor=2A2040" alt="CSS"> <img src="https://img.shields.io/badge/C-A6CBEF?style=for-the-badge&logo=c&logoColor=2A2040" alt="C"> <img src="https://img.shields.io/badge/Android_Studio-DD9AE6?style=for-the-badge&logo=androidstudio&logoColor=2A2040" alt="Android Studio"> <img src="https://img.shields.io/badge/IntelliJ_IDEA-8767BD?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA"></p>
 
-<h3 align="center">Projects</h3>
-
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-<h4 align="center"><a href="https://github.com/tooDonnie/desktop-panel">Desktop Panel</a></h4>
-<p align="center"><a href="https://github.com/tooDonnie/desktop-panel"><img src="https://raw.githubusercontent.com/tooDonnie/desktop-panel/main/src/Help/Pictures/demo.gif" alt="Desktop Panel demo" width="100%"></a></p>
-<p>A Windows panel for your shortcuts, opened from the tray. Boxes, drag and drop and color themes. C# and WPF.</p>
-</td>
-<td width="50%" valign="top">
-<h4 align="center"><a href="https://github.com/tooDonnie/Roguelike">Roguelike</a></h4>
-<p>My final project for Code in Place 2025, a small roguelike in Python. Uploaded again from June 2025.</p>
-</td>
-</tr>
-</table>
-
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:A6CBEF,50:DD9AE6,100:8767BD" alt="" width="100%"></p>
