@@ -8,7 +8,7 @@
 
 <h3 align="center">Current stack</h3>
 
-<p align="center"><img src="https://img.shields.io/badge/Unity-2A2040?style=for-the-badge&logo=unity&logoColor=white" alt="Unity"> <img src="https://img.shields.io/badge/C%23-8767BD?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#"> <img src="https://img.shields.io/badge/Git-DD9AE6?style=for-the-badge&logo=git&logoColor=2A2040" alt="Git"> <img src="https://img.shields.io/badge/Blender-EDDA52?style=for-the-badge&logo=blender&logoColor=2A2040" alt="Blender"></p>
+<p align="center"><img src="https://img.shields.io/badge/Unity-2A2040?style=for-the-badge&logo=unity&logoColor=white" alt="Unity"> <img src="https://img.shields.io/badge/C%23-8767BD?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#"> <img src="https://img.shields.io/badge/Git-DD9AE6?style=for-the-badge&logo=git&logoColor=2A2040" alt="Git"> <img src="https://img.shields.io/badge/Blender-EDDA52?style=for-the-badge&logo=blender&logoColor=2A2040" alt="Blender"> <img src="https://img.shields.io/badge/Krita-A6CBEF?style=for-the-badge&logo=krita&logoColor=2A2040" alt="Krita"></p>
 
 <h3 align="center">Also worked with</h3>
 
